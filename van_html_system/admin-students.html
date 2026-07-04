@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+        <h2>🚐 VanSystem</h2>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a class="active" href="admin-students.html">Students</a>
+        <a href="admin-parents.html">Parents</a>
+        <a href="admin-payments.html">Payments</a>
+        <a href="admin-announcements.html">Announcements</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main-content">
+
+        <div class="dashboard-header">
+            <div>
+                <h1 class="page-title">Student Management</h1>
+                <p>View and manage all registered students, schools, sessions and pickup locations.</p>
+            </div>
+
+            <button class="btn">+ Add Student</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2>45</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Morning Session</h3>
+                <h2>24</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Afternoon Session</h3>
+                <h2>21</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Schools</h3>
+                <h2>3</h2>
+            </div>
+        </div>
+
+        <div class="table-box">
+
+            <div class="table-header">
+                <div>
+                    <h2>Registered Students</h2>
+                    <p>Search and filter student records.</p>
+                </div>
+            </div>
+
+            <div class="filter-row">
+                <input type="text" placeholder="Search student, parent or school...">
+
+                <select>
+                    <option>All Schools</option>
+                    <option>SK Seri Damai</option>
+                    <option>SK Bandar Baru</option>
+                    <option>SMK Bandar Baru</option>
+                </select>
+
+                <select>
+                    <option>All Sessions</option>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                </select>
+
+                <button class="btn">Search</button>
+            </div>
+
+            <table>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Parent Name</th>
+                    <th>School</th>
+                    <th>Class</th>
+                    <th>Session</th>
+                    <th>Pickup Location</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Adam Bin Ali</strong><br>
+                        <small>Student ID: STU001</small>
+                    </td>
+                    <td>Ali Bin Ahmad</td>
+                    <td>SK Seri Damai</td>
+                    <td>Year 3</td>
+                    <td><span class="badge morning">Morning</span></td>
+                    <td>Taman Seri Damai</td>
+                    <td><span class="badge paid">Active</span></td>
+                    <td>
+                        <button class="small-btn">View</button>
+                        <button class="small-btn edit">Edit</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Aisyah Binti Ali</strong><br>
+                        <small>Student ID: STU002</small>
+                    </td>
+                    <td>Ali Bin Ahmad</td>
+                    <td>SK Seri Damai</td>
+                    <td>Year 1</td>
+                    <td><span class="badge afternoon">Afternoon</span></td>
+                    <td>Taman Seri Damai</td>
+                    <td><span class="badge paid">Active</span></td>
+                    <td>
+                        <button class="small-btn">View</button>
+                        <button class="small-btn edit">Edit</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Danish Bin Amir</strong><br>
+                        <small>Student ID: STU003</small>
+                    </td>
+                    <td>Amirul Hakim</td>
+                    <td>SK Bandar Baru</td>
+                    <td>Year 4</td>
+                    <td><span class="badge morning">Morning</span></td>
+                    <td>Taman Melati</td>
+                    <td><span class="badge pending">Pending</span></td>
+                    <td>
+                        <button class="small-btn">View</button>
+                        <button class="small-btn edit">Edit</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Hana Binti Amir</strong><br>
+                        <small>Student ID: STU004</small>
+                    </td>
+                    <td>Nur Aisyah</td>
+                    <td>SMK Bandar Baru</td>
+                    <td>Form 1</td>
+                    <td><span class="badge afternoon">Afternoon</span></td>
+                    <td>Apartment Mawar</td>
+                    <td><span class="badge paid">Active</span></td>
+                    <td>
+                        <button class="small-btn">View</button>
+                        <button class="small-btn edit">Edit</button>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

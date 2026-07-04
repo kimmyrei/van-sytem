@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Payment Proof | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🚐 VanSystem</div>
+
+    <div>
+        <a href="parent-dashboard.html">Dashboard</a>
+        <a href="add-student.html">Add Child</a>
+        <a href="index.html">Logout</a>
+    </div>
+</div>
+
+<div class="payment-upload-page">
+
+    <div class="payment-info-panel">
+        <div class="login-badge">MONTHLY PAYMENT</div>
+
+        <h1>Upload Your Payment Receipt</h1>
+
+        <p>
+            Please transfer the monthly school van fee using bank transfer or DuitNow.
+            After payment, upload your receipt here for admin verification.
+        </p>
+
+        <div class="bank-card">
+            <h2>Bank Details</h2>
+
+            <div class="bank-row">
+                <span>Account Name</span>
+                <strong>Van Transport Business</strong>
+            </div>
+
+            <div class="bank-row">
+                <span>Bank Account</span>
+                <strong>1234567890</strong>
+            </div>
+
+            <div class="bank-row">
+                <span>Monthly Fee</span>
+                <strong>RM120</strong>
+            </div>
+
+            <div class="bank-row">
+                <span>Payment Method</span>
+                <strong>Bank Transfer / DuitNow</strong>
+            </div>
+        </div>
+
+        <div class="payment-note">
+            <strong>Important:</strong>
+            Please make sure the receipt image is clear before submitting.
+        </div>
+    </div>
+
+    <div class="payment-upload-card">
+        <div class="form-header">
+            <div class="form-icon">💳</div>
+            <h1>Submit Payment Proof</h1>
+            <p>Your payment will be reviewed by admin after submission.</p>
+        </div>
+
+        <form onsubmit="pay(event)">
+            <label>Choose Student</label>
+            <select required>
+                <option value="">Select student</option>
+                <option>Adam Bin Ali</option>
+                <option>Aisyah Binti Ali</option>
+            </select>
+
+            <label>Payment Month</label>
+            <select required>
+                <option value="">Select month</option>
+                <option>July 2026</option>
+                <option>August 2026</option>
+                <option>September 2026</option>
+                <option>October 2026</option>
+                <option>November 2026</option>
+                <option>December 2026</option>
+            </select>
+
+            <label>Amount Paid (RM)</label>
+            <input type="number" placeholder="Example: 120" required>
+
+            <label>Payment Date</label>
+            <input type="date" required>
+
+            <label>Upload Receipt</label>
+            <input type="file" accept="image/*,.pdf" required>
+
+            <label>Payment Note</label>
+            <textarea placeholder="Optional: Example, paid using mother's account"></textarea>
+
+            <button class="btn payment-submit-btn" type="submit">
+                Submit Payment Proof
+            </button>
+        </form>
+
+        <div class="payment-status-box">
+            <h3>Payment Status Guide</h3>
+
+            <div class="status-guide">
+                <span class="badge pending">Pending</span>
+                <p>Receipt submitted and waiting for admin approval.</p>
+            </div>
+
+            <div class="status-guide">
+                <span class="badge paid">Paid</span>
+                <p>Payment has been approved by admin.</p>
+            </div>
+
+            <div class="status-guide">
+                <span class="badge rejected">Rejected</span>
+                <p>Receipt is unclear or payment information is incorrect.</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function pay(e) {
+    e.preventDefault();
+
+    alert("Payment proof uploaded successfully! Waiting for admin approval.");
+
+    location.href = "parent-dashboard.html";
+}
+</script>
+
+</body>
+</html>

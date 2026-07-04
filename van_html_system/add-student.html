@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Child | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🚐 VanSystem</div>
+    <div>
+        <a href="parent-dashboard.html">Dashboard</a>
+        <a href="upload-payment.html">Payment</a>
+        <a href="index.html">Logout</a>
+    </div>
+</div>
+
+<div class="form-page">
+
+    <div class="form-side-info">
+        <div class="login-badge">CHILD REGISTRATION</div>
+
+        <h1>Add Your Child’s Van Details</h1>
+
+        <p>
+            Please fill in your child’s school information, session and pickup location.
+            This helps the admin arrange the correct van route and schedule.
+        </p>
+
+        <div class="login-benefits">
+            <div>✅ School information</div>
+            <div>✅ Morning / afternoon session</div>
+            <div>✅ Pickup location</div>
+            <div>✅ Parent dashboard record</div>
+        </div>
+    </div>
+
+    <div class="child-form-card">
+        <div class="form-header">
+            <div class="form-icon">🎒</div>
+            <h1>Add Child Details</h1>
+            <p>Enter your child’s details for the school van service.</p>
+        </div>
+
+        <form onsubmit="save(event)">
+
+            <label>Student Full Name</label>
+            <input type="text" placeholder="Example: Adam Bin Ali" required>
+
+            <label>School Name</label>
+            <select required>
+                <option value="">Select school</option>
+                <option>SK Seri Damai</option>
+                <option>SK Bandar Baru</option>
+                <option>SMK Bandar Baru</option>
+                <option>Other</option>
+            </select>
+
+            <label>Class / Year</label>
+            <input type="text" placeholder="Example: Year 3 / Form 1" required>
+
+            <label>School Session</label>
+            <select required>
+                <option value="">Choose session</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+            </select>
+
+            <label>Home Address</label>
+            <textarea placeholder="Enter full home address" required></textarea>
+
+            <label>Pickup Location</label>
+            <textarea placeholder="Example: In front of guard house / Lobby / Main gate" required></textarea>
+
+            <label>Additional Notes</label>
+            <textarea placeholder="Optional: allergies, special instruction, emergency note"></textarea>
+
+            <button class="btn child-save-btn" type="submit">Save Child Details</button>
+        </form>
+    </div>
+
+</div>
+
+<script>
+function save(e) {
+    e.preventDefault();
+
+    alert("Child details saved successfully!");
+
+    location.href = "parent-dashboard.html";
+}
+</script>
+
+</body>
+</html>

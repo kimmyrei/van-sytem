@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Login | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🚐 VanSystem</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="parent-login.html">Parent Portal</a>
+    </div>
+</div>
+
+<div class="admin-login-page">
+
+    <div class="admin-login-left">
+        <div class="login-badge">ADMIN CONTROL PANEL</div>
+
+        <h1>Manage Your Van Business in One Place</h1>
+
+        <p>
+            Login as admin to view parent accounts, student records, school sessions,
+            payment receipts, monthly collection, and announcements.
+        </p>
+
+        <div class="admin-feature-list">
+            <div>📋 Student management</div>
+            <div>👨‍👩‍👧 Parent records</div>
+            <div>💳 Payment approval</div>
+            <div>📢 Announcements</div>
+        </div>
+    </div>
+
+    <div class="admin-login-card">
+        <div class="form-header">
+            <div class="form-icon">🛡️</div>
+            <h1>Admin Login</h1>
+            <p>Enter your admin username and password to continue.</p>
+        </div>
+
+        <form onsubmit="admin(event)">
+            <label>Username</label>
+            <input type="text" placeholder="Enter admin username" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter admin password" required>
+
+            <button class="btn btn-green admin-login-btn" type="submit">
+                Login to Admin Dashboard
+            </button>
+        </form>
+
+        <div class="admin-demo-box">
+            <strong>Demo Access</strong>
+            <p>Username: admin</p>
+            <p>Password: admin123</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function admin(e) {
+    e.preventDefault();
+
+    alert("Admin login successful!");
+
+    location.href = "admin-dashboard.html";
+}
+</script>
+
+</body>
+</html>

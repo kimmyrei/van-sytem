@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Parent Registration | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🚐 VanSystem</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="parent-login.html">Login</a>
+    </div>
+</div>
+
+<div class="form-container register-card">
+    <div class="form-header">
+        <div class="form-icon">👨‍👩‍👧</div>
+        <h1>Create Parent Account</h1>
+        <p>
+            Register your parent account first. After login, you can add your child’s
+            school van information inside the dashboard.
+        </p>
+    </div>
+
+    <form onsubmit="goLogin(event)">
+        <label>Parent Full Name</label>
+        <input type="text" placeholder="Example: Ahmad Bin Ali" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Example: 0123456789" required>
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Example: parent@email.com" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Create password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm password" required>
+
+        <button class="btn register-btn" type="submit">Create Account</button>
+    </form>
+
+    <div class="after-register-info">
+        <h3>What happens next?</h3>
+
+        <div class="step-box">
+            <span>1</span>
+            <p>Register your parent account.</p>
+        </div>
+
+        <div class="step-box">
+            <span>2</span>
+            <p>Login to your parent dashboard.</p>
+        </div>
+
+        <div class="step-box">
+            <span>3</span>
+            <p>Add your child’s school, session, address and pickup location.</p>
+        </div>
+    </div>
+
+    <p class="small-text">
+        Already registered?
+        <a href="parent-login.html">Login here</a>
+    </p>
+</div>
+
+<script>
+function goLogin(e) {
+    e.preventDefault();
+
+    alert("Registration successful! Please login to continue.");
+
+    location.href = "parent-login.html";
+}
+</script>
+
+</body>
+</html>

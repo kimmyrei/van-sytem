@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parent Dashboard | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="sidebar">
+        <h2>🚐 VanSystem</h2>
+        <a class="active" href="parent-dashboard.html">Dashboard</a>
+        <a href="add-student.html">Add Child</a>
+        <a href="upload-payment.html">Payment</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main-content">
+        <div class="dashboard-header">
+            <div>
+                <h1 class="page-title">Parent Dashboard</h1>
+                <p>Welcome back. Manage your children, payments and updates here.</p>
+            </div>
+            <a href="upload-payment.html" class="btn">Upload Payment</a>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>My Children</h3>
+                <h2>2</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Payment</h3>
+                <h2>1</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Paid</h3>
+                <h2>RM240</h2>
+            </div>
+        </div>
+
+        <div class="announcement">
+            <strong>📢 Payment Reminder</strong>
+            <p>Please upload your monthly payment receipt before the 5th of every month.</p>
+        </div>
+
+        <div class="announcement">
+            <strong>🚐 Van Delay Notice</strong>
+            <p>The van may be late by 10 minutes due to traffic. Thank you for your patience.</p>
+        </div>
+
+        <div class="table-box">
+            <h2>My Children</h2>
+
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>School</th>
+                    <th>Class</th>
+                    <th>Session</th>
+                    <th>Pickup Location</th>
+                    <th>Payment</th>
+                </tr>
+
+                <tr>
+                    <td>Adam Bin Ali</td>
+                    <td>SK Seri Damai</td>
+                    <td>Year 3</td>
+                    <td>Morning</td>
+                    <td>Taman Seri Damai</td>
+                    <td><span class="badge pending">Pending</span></td>
+                </tr>
+
+                <tr>
+                    <td>Aisyah Binti Ali</td>
+                    <td>SK Seri Damai</td>
+                    <td>Year 1</td>
+                    <td>Afternoon</td>
+                    <td>Taman Seri Damai</td>
+                    <td><span class="badge paid">Paid</span></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

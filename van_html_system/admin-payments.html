@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Management | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+        <h2>🚐 VanSystem</h2>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-students.html">Students</a>
+        <a href="admin-parents.html">Parents</a>
+        <a class="active" href="admin-payments.html">Payments</a>
+        <a href="admin-announcements.html">Announcements</a>
+        <a href="index.html">Logout</a>
+    </div>
+
+    <div class="main-content">
+
+        <div class="dashboard-header">
+            <div>
+                <h1 class="page-title">Payment Management</h1>
+                <p>Review monthly payments, check uploaded receipts and update payment status.</p>
+            </div>
+
+            <button class="btn">Export Report</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Collection</h3>
+                <h2>RM1,080</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Paid</h3>
+                <h2>9</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Review</h3>
+                <h2>3</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Unpaid</h3>
+                <h2>4</h2>
+            </div>
+        </div>
+
+        <div class="payment-alert">
+            <div>
+                <h3>💳 Monthly Payment Tracking</h3>
+                <p>Parents upload their bank transfer receipt. Admin can approve, reject or remind unpaid parents.</p>
+            </div>
+            <a href="#" class="btn btn-outline">View Bank Details</a>
+        </div>
+
+        <div class="table-box">
+
+            <div class="table-header">
+                <div>
+                    <h2>Payment Records</h2>
+                    <p>Manage parent payment proof and monthly fee status.</p>
+                </div>
+            </div>
+
+            <div class="filter-row">
+                <input type="text" placeholder="Search parent, student or month...">
+
+                <select>
+                    <option>All Status</option>
+                    <option>Paid</option>
+                    <option>Pending</option>
+                    <option>Unpaid</option>
+                    <option>Rejected</option>
+                </select>
+
+                <select>
+                    <option>All Months</option>
+                    <option>July 2026</option>
+                    <option>August 2026</option>
+                    <option>September 2026</option>
+                </select>
+
+                <button class="btn">Search</button>
+            </div>
+
+            <table>
+                <tr>
+                    <th>Parent</th>
+                    <th>Student</th>
+                    <th>Month</th>
+                    <th>Amount</th>
+                    <th>Receipt</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Ali Bin Ahmad</strong><br>
+                        <small>012-3456789</small>
+                    </td>
+                    <td>Adam Bin Ali</td>
+                    <td>July 2026</td>
+                    <td><strong>RM120</strong></td>
+                    <td>
+                        <a href="#" class="receipt-link">View Receipt</a>
+                    </td>
+                    <td>
+                        <span class="badge pending">Pending</span>
+                    </td>
+                    <td>
+                        <button class="small-btn edit">Approve</button>
+                        <button class="small-btn danger">Reject</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Amirul Hakim</strong><br>
+                        <small>013-4567890</small>
+                    </td>
+                    <td>Danish Bin Amir</td>
+                    <td>July 2026</td>
+                    <td><strong>RM120</strong></td>
+                    <td>
+                        <a href="#" class="receipt-link">View Receipt</a>
+                    </td>
+                    <td>
+                        <span class="badge paid">Paid</span>
+                    </td>
+                    <td>
+                        <button class="small-btn">View</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Nur Aisyah</strong><br>
+                        <small>014-5678901</small>
+                    </td>
+                    <td>Hana Binti Amir</td>
+                    <td>July 2026</td>
+                    <td><strong>RM120</strong></td>
+                    <td>
+                        <span class="no-receipt">No Receipt</span>
+                    </td>
+                    <td>
+                        <span class="badge unpaid">Unpaid</span>
+                    </td>
+                    <td>
+                        <button class="small-btn warning">Remind</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <strong>Siti Mariam</strong><br>
+                        <small>019-7788990</small>
+                    </td>
+                    <td>Farhan Bin Zaki</td>
+                    <td>July 2026</td>
+                    <td><strong>RM120</strong></td>
+                    <td>
+                        <a href="#" class="receipt-link">View Receipt</a>
+                    </td>
+                    <td>
+                        <span class="badge rejected">Rejected</span>
+                    </td>
+                    <td>
+                        <button class="small-btn warning">Request Again</button>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

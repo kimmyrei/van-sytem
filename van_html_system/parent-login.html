@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Parent Login | VanSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🚐 VanSystem</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="parent-register.html">Register</a>
+    </div>
+</div>
+
+<div class="login-page">
+
+    <div class="login-left">
+        <div class="login-badge">PARENT PORTAL</div>
+
+        <h1>Welcome Back</h1>
+
+        <p>
+            Login to manage your child’s school van information, check payment status,
+            upload monthly receipts, and receive important announcements from admin.
+        </p>
+
+        <div class="login-benefits">
+            <div>✅ View child details</div>
+            <div>✅ Upload payment proof</div>
+            <div>✅ Check payment status</div>
+            <div>✅ Read latest announcements</div>
+        </div>
+    </div>
+
+    <div class="login-card">
+        <div class="form-header">
+            <div class="form-icon">👨‍👩‍👧</div>
+            <h1>Parent Login</h1>
+            <p>Enter your registered email and password to continue.</p>
+        </div>
+
+        <form onsubmit="login(event)">
+            <label>Email Address</label>
+            <input type="email" placeholder="Example: parent@email.com" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <div class="login-options">
+                <label class="remember">
+                    <input type="checkbox">
+                    Remember me
+                </label>
+
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button class="btn login-btn" type="submit">Login to Dashboard</button>
+        </form>
+
+        <p class="small-text">
+            New parent?
+            <a href="parent-register.html">Create an account</a>
+        </p>
+    </div>
+
+</div>
+
+<script>
+function login(e) {
+    e.preventDefault();
+
+    alert("Login successful!");
+
+    location.href = "parent-dashboard.html";
+}
+</script>
+
+</body>
+</html>
